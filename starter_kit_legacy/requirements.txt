@@ -1,0 +1,3 @@
+# Zero third-party runtime dependencies required!
+# This starter kit uses Python 3.10+ standard library only (urllib, sqlite3, hmac, http.server).
+# No pip install is needed — just run: python3 main.py
